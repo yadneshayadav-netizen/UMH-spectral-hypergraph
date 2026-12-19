@@ -1,0 +1,9 @@
+UMH-tuned vs MS            PRI: mean diff +0.0047  wins 55%  p=1.79e-02
+UMH-tuned vs MS            VoI: mean diff -0.0477  wins 64%  p=4.56e-06
+UMH-tuned vs MS            Cov: mean diff +0.0102  wins 55%  p=2.57e-02
+UMH-tuned vs LapAvg-tuned  PRI: mean diff +0.0052  wins 60%  p=1.61e-03
+UMH-tuned vs LapAvg-tuned  VoI: mean diff -0.0217  wins 59%  p=2.90e-02
+UMH-tuned vs LapAvg-tuned  Cov: mean diff +0.0099  wins 56%  p=5.92e-02
+UMH-tuned vs UMH           PRI: mean diff +0.0333  wins 83%  p=1.79e-22
+UMH-tuned vs UMH           VoI: mean diff -0.1559  wins 78%  p=3.16e-20
+UMH-tuned vs UMH           Cov: mean diff +0.0759  wins 75%  p=2.14e-18

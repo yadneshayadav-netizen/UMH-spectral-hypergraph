@@ -1,0 +1,14 @@
+== v3_weiz1.npz
+UMH-tuned vs LapAvg-tuned  PRI +0.051 (p=0.003) VoI -0.128 (p=0.0001) Cov +0.054 (p=0.002) F +0.019 (p=0.05)
+UMH-tuned vs MS            PRI +0.024 (p=0.05) VoI -0.046 (p=0.04) Cov +0.037 (p=0.001) F +0.065 (p=0.0002)
+UMH-tuned vs COL           PRI +0.001 (p=0.8) VoI -0.020 (p=0.9) Cov -0.002 (p=0.9) F -0.028 (p=0.2)
+UMH-tuned vs UMH-tuned-g   PRI +0.090 (p=3e-05) VoI -0.201 (p=2e-06) Cov +0.103 (p=3e-06) F -0.031 (p=0.009)
+UMH-tuned vs FH            PRI -0.002 (p=0.6) VoI +0.075 (p=0.02) Cov -0.001 (p=0.7) F +0.043 (p=0.05)
+UMH-tuned vs CoReg-COL+MS  PRI +0.005 (p=0.9) VoI -0.039 (p=0.3) Cov +0.001 (p=1) F -0.020 (p=0.3)
+== v3_weiz2.npz
+UMH-tuned vs LapAvg-tuned  PRI +0.069 (p=1e-05) VoI -0.135 (p=0.002) Cov +0.075 (p=6e-05) F +0.061 (p=0.0005)
+UMH-tuned vs MS            PRI +0.029 (p=0.03) VoI -0.063 (p=0.0002) Cov +0.026 (p=0.1) F +0.017 (p=0.2)
+UMH-tuned vs COL           PRI +0.039 (p=0.02) VoI -0.064 (p=0.3) Cov +0.043 (p=0.02) F +0.062 (p=0.01)
+UMH-tuned vs UMH-tuned-g   PRI +0.121 (p=4e-09) VoI -0.242 (p=7e-09) Cov +0.133 (p=1e-08) F +0.042 (p=0.3)
+UMH-tuned vs FH            PRI -0.001 (p=0.2) VoI -0.063 (p=0.03) Cov -0.010 (p=0.5) F -0.043 (p=0.4)
+UMH-tuned vs CoReg-COL+MS  PRI +0.046 (p=0.001) VoI -0.087 (p=0.04) Cov +0.049 (p=0.002) F +0.068 (p=0.02)

@@ -1,0 +1,16 @@
+[PASS] P1: spectrum of Delta in [0,1]
+[PASS] P1: Delta sqrt(d) = 0
+[PASS] Lemma: Theta = sum_r M_r^1/2 Theta_r M_r^1/2
+[PASS] Lemma: sum_r m_r(v) = 1
+[PASS] P2: energy identity
+[PASS] P2: f_S^T Delta f_S = NMCut(S)
+[PASS] P2: ||f_S||=1, f_S _|_ sqrt(d)
+[PASS] P2: lambda_2 <= NMCut(S)
+[PASS] P3: graph case Delta = L_sym(sum alpha A)/2
+[PASS] Cor: proportional degrees -> weighted Laplacian averaging
+[PASS] P5: removal of rep 0: 0.143 <= 1.284 <= 3rho=1.740
+[PASS] P5: removal of rep 1: 0.252 <= 1.832 <= 3rho=2.330
+[PASS] P5: removal of rep 2: 0.053 <= 0.244 <= 3rho=0.360
+[PASS] P5: stress test 300 random instances, violations=0
+ALL PASS
+[PASS] P2(iii): K-way relaxation bound, violations=0

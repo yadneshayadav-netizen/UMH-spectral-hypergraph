@@ -1,0 +1,26 @@
+== UMH: selected weights per fold (COL TEX MS BD):
+    [0.125 0.    0.75  0.125]
+    [0.125 0.    0.75  0.125]
+    [0.125 0.    0.75  0.125]
+    [0.125 0.    0.75  0.125]
+    [0.125 0.    0.75  0.125]
+   held-out-fold Cov 0.5260 +- 0.0180
+   test PRI 0.7963+-0.0000  VoI 1.3151+-0.0000  Cov 0.5185+-0.0000
+== LapAvg: selected weights per fold (COL TEX MS BD):
+    [0.125 0.    0.875 0.   ]
+    [0.125 0.    0.875 0.   ]
+    [0.125 0.    0.875 0.   ]
+    [0.125 0.    0.875 0.   ]
+    [0.125 0.    0.875 0.   ]
+   held-out-fold Cov 0.5200 +- 0.0192
+   test PRI 0.7963+-0.0000  VoI 1.3370+-0.0000  Cov 0.5181+-0.0000
+UMH weights selected on all train+val: [0.125 0.    0.75  0.125] -> test [np.float32(0.7963), np.float32(1.3151), np.float32(0.5185)]
+LapAvg weights selected on all train+val: [0.125 0.    0.875 0.   ] -> test [np.float32(0.7963), np.float32(1.337), np.float32(0.5181)]
+UMH test Cov: MS-only 0.5154, equal 0.4489, best-on-test(oracle) 0.5248 at [0.125 0.    0.875 0.   ]; fraction of grid beating MS-only: 0.05
+LapAvg test Cov: MS-only 0.5152, equal 0.4429, best-on-test(oracle) 0.5195 at [0.    0.    0.875 0.125]; fraction of grid beating MS-only: 0.01
+UMH-CV vs MS        PRI: diff +0.0037 wins 56% p=0.0173
+UMH-CV vs LapAvg-CV PRI: diff +0.0000 wins 57% p=0.0861
+UMH-CV vs MS        VoI: diff -0.0656 wins 68% p=1.07e-07
+UMH-CV vs LapAvg-CV VoI: diff -0.0219 wins 60% p=0.00475
+UMH-CV vs MS        Cov: diff +0.0031 wins 59% p=0.0528
+UMH-CV vs LapAvg-CV Cov: diff +0.0004 wins 52% p=0.371
